@@ -1,0 +1,7 @@
+import pandas as pd
+
+# Load the data from the CSV file
+data = pd.read_csv('data.csv')
+
+# Print the shape of the dataset
+print(f"The shape of the dataset is: {data.shape}")

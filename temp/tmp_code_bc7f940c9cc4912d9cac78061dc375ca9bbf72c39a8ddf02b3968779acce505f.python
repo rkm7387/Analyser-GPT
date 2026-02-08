@@ -1,0 +1,17 @@
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# Load the data from the CSV file
+data = pd.read_csv('data.csv')
+
+# Count the number of survived and deceased passengers
+survival_counts = data['Survived'].value_counts()
+
+# Plot the data
+plt.bar(survival_counts.index, survival_counts.values, color=['red', 'green'])
+plt.xticks([0, 1], ['Deceased', 'Survived'])
+plt.xlabel('Passenger Status')
+plt.ylabel('Number of Passengers')
+plt.title('Number of Survived and Deceased Passengers')
+plt.savefig('output.png')
+print("The graph has been saved as 'output.png'")

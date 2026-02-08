@@ -1,0 +1,12 @@
+import pandas as pd
+
+# Load the CSV file into a DataFrame
+df = pd.read_csv('data.csv')
+
+# Assuming the column representing gender is named 'Gender'
+# Count occurrences of each gender
+gender_counts = df['Gender'].value_counts()
+
+# Display the results
+print("Total number of Males and Females in the dataset:")
+print(gender_counts)
